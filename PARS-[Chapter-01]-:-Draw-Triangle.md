@@ -168,3 +168,6 @@ void Shader::Draw()
 }
 ```
 이렇게 설정해주면 된다.
+
+정리하자면 단순히 삼각형을 그리는데 있어서 삼각형의 정점의 정보를 담을 수 있는 Vertex Buffer가 필요하고 그 Buffer를 렌더링 파이프라인에 묶기 위한 Verter Buffer View가 필요하다.  
+또한 Root Signature는 사용할 셰이더와 호환이 되어야 하고 PSO를 사용해서 Shader의 정보에 맞게 작성한 후 각각 Draw를 하기 전에 CommandList에 설정해 주어야 한다.

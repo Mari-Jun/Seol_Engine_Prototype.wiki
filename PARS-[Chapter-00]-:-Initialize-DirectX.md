@@ -1,1 +1,1 @@
-#Initialize DirectX
+# Initialize DirectX

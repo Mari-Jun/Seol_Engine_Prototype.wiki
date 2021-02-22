@@ -9,3 +9,4 @@ PARS[Engine]을 개발하면서 설계한 프레임워크, 사용한 기술등�
 
 ### Chapter 01 : Draw
 * __1-1 : [Draw Triangle](https://github.com/Mari-Jun/Physics_and_Rendering_Simulation/wiki/PARS-%5BChapter-01%5D-:-Draw-Triangle)__
+* __1-2 : [Camera and WorldMatrix](https://github.com/Mari-Jun/Physics_and_Rendering_Simulation/wiki/PARS-%5BChapter-01%5D-:-Camera-and-WorldMatrix)__

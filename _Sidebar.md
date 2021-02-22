@@ -9,6 +9,7 @@
 
 ### Chapter 01 : Draw
 * __1-1 : [Draw Triangle](https://github.com/Mari-Jun/Physics_and_Rendering_Simulation/wiki/PARS-%5BChapter-01%5D-:-Draw-Triangle)__
+* __1-2 : [Camera and WorldMatrix](https://github.com/Mari-Jun/Physics_and_Rendering_Simulation/wiki/PARS-%5BChapter-01%5D-:-Camera-and-WorldMatrix)__
 
 ***
 
